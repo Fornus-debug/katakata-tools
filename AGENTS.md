@@ -1,0 +1,2 @@
+# Development rules
+Read docs/project-context.md, todo.md, decisions.md, handover.md before changes. Keep processing local, avoid secrets and destructive operations. Update the four documents after work. Test calculations, CSV parsing and output safety before release.
